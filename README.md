@@ -18,7 +18,7 @@ Python 3.10 or newer. No third-party packages are required.
 
 ## Run the tests (PowerShell)
 
-From `C:\AI Assesement\ai-assisted-course-registration`:
+From the project root:
 
 ```powershell
 python -m unittest discover -s tests -v
